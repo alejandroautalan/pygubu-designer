@@ -12,7 +12,15 @@ if sys.version_info >= (3, 11):
     from enum import StrEnum
 else:
 
-    class StrEnum(str, Enum): ...
+    class StrEnum(str, Enum):
+        def __str__(self) -> str:
+            return str(self.value)
+
+        @staticmethod
+        def _generate_next_value_(
+            name: str, start: int, count: int, last_values: list
+        ) -> str:
+            return name.lower()
 
 
 logger = logging.getLogger(__name__)
