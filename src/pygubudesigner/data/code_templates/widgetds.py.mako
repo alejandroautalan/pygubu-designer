@@ -39,13 +39,17 @@ ${callbacks}\
 <%block name="main">
 % if not MODULE_BODY:
 # <MODULE_BODY>
-if __name__ == "__main__":
+def main():
     root = tk.Tk()
     widget = ${class_name}(root)
 % if not main_widget_is_toplevel:
     widget.pack(expand=True, fill="both")
 % endif
     root.mainloop()
+
+
+if __name__ == "__main__":
+    main()
 # </MODULE_BODY>
 % else:
 ${MODULE_BODY}

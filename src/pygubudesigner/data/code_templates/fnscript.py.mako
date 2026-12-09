@@ -69,7 +69,7 @@ ${widget_code}
 </%block>
 
 <%block name="main" filter="trim">
-if __name__ == "__main__":
+def main():
 % if main_widget_is_toplevel:
     app = ${class_name}()
     app.mainloop()
@@ -80,4 +80,8 @@ if __name__ == "__main__":
         root.configure(menu=app)
     root.mainloop()
 % endif
+
+
+if __name__ == "__main__":
+    main()
 </%block>

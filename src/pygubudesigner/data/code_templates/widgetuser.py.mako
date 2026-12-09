@@ -22,11 +22,15 @@ class ${class_name}(baseui.${class_name}UI):
 </%block>
 
 <%block name="main">
-if __name__ == "__main__":
+def main():
     root = tk.Tk()
     widget = ${class_name}(root)
 % if not main_widget_is_toplevel:
     widget.pack(expand=True, fill="both")
 % endif
     root.mainloop()
+
+
+if __name__ == "__main__":
+    main()
 </%block>

@@ -15,7 +15,7 @@ ${import_lines}
 <%block name="class_definition"/>
 
 <%block name="main" filter="trim">
-if __name__ == "__main__":
+def main():
 % if main_widget_is_toplevel:
     app = ${class_name}()
     app.run()
@@ -24,4 +24,8 @@ if __name__ == "__main__":
     app = ${class_name}(root)
     app.run()
 % endif
+
+
+if __name__ == "__main__":
+    main()
 </%block>
