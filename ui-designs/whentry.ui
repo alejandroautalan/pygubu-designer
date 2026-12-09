@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<interface version="1.5" author="PygubuDesigner 0.41.4">
+  <project>
+    <settings>
+      <setting id="name">Width-Height property editor</setting>
+      <setting id="description">A design for updating whentry property editor.
+
+Wishlist:
+
+- Add button to select common sizes, just like geometry property.</setting>
+      <setting id="template">fnscript</setting>
+      <setting id="main_widget">fcontainer</setting>
+      <setting id="module_namespace" />
+      <setting id="module_name">width_height_property_editor</setting>
+      <setting id="main_classname">TextPropertyEditor</setting>
+      <setting id="output_dir">../../../../../../tmp</setting>
+      <setting id="builder_namespace">custom_widgets</setting>
+      <setting id="output_dir2" />
+      <setting id="generate_code_onsave">False</setting>
+      <setting id="use_i18n">False</setting>
+      <setting id="all_ids_attributes">False</setting>
+      <setting id="import_tkvariables">False</setting>
+      <setting id="use_ttk_styledefinition_file">False</setting>
+      <setting id="use_window_centering_code">False</setting>
+      <setting id="ttk_style_definition_file" />
+      </settings>
+    <customwidgets />
+    <resources />
+    </project>
+  <object class="ttk.Frame" id="fcontainer" named="True">
+    <property name="height">200</property>
+    <property name="width">200</property>
+    <layout manager="pack">
+      <property name="expand">True</property>
+      <property name="fill">x</property>
+      <property name="side">top</property>
+      </layout>
+    <child>
+      <object class="ttk.Label" id="_wlabel" named="True">
+        <property name="font">TkSmallCaptionFont</property>
+        <property name="text" translatable="yes">w:</property>
+        <layout manager="grid">
+          <property name="column">0</property>
+          <property name="row">0</property>
+          </layout>
+        </object>
+      </child>
+    <child>
+      <object class="ttk.Entry" id="_weditor" named="True">
+        <property name="width">4</property>
+        <layout manager="grid">
+          <property name="column">1</property>
+          <property name="row">0</property>
+          <property name="sticky">ew</property>
+          </layout>
+        </object>
+      </child>
+    <child>
+      <object class="ttk.Label" id="_hlabel" named="True">
+        <property name="font">TkSmallCaptionFont</property>
+        <property name="text" translatable="yes">h:</property>
+        <layout manager="grid">
+          <property name="column">2</property>
+          <property name="row">0</property>
+          </layout>
+        </object>
+      </child>
+    <child>
+      <object class="ttk.Entry" id="_heditor" named="True">
+        <property name="width">4</property>
+        <layout manager="grid">
+          <property name="column">3</property>
+          <property name="row">0</property>
+          <property name="sticky">ew</property>
+          </layout>
+        </object>
+      </child>
+    <child>
+      <object class="ttk.OptionMenu" id="optionmenu1">
+        <property name="command" type="command" cbtype="simple">on_option_selected</property>
+        <layout manager="grid">
+          <property name="column">4</property>
+          <property name="padx">1p 0</property>
+          <property name="row">0</property>
+          </layout>
+        </object>
+      </child>
+    </object>
+  </interface>
