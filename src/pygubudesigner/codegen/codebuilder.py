@@ -226,9 +226,9 @@ class UI2Code(Builder):  # pylint: disable=too-many-instance-attributes
         self,
         uidef,
         target,
-        _methods_for: list = None,
+        methods_for: list = None,
         on_first_object_cb: str = None,
-    ):
+    ):  # pylint:disable=unused-argument
         self.generate(
             uidef,
             target,
